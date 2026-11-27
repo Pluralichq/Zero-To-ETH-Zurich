@@ -19,7 +19,7 @@ This work is licensed under the **Creative Commons Attribution-NonCommercial-NoD
 
 ## Credits
 - **Created by:** FFWeath
-- **Published by:** XrousDev
+- **Published by:** Pluralic
 
 
 
